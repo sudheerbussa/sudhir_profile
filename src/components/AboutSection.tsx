@@ -8,22 +8,22 @@ const highlights = [
   {
     icon: Cpu,
     title: "Firmware Expert",
-    description: "ESP32, STM32, 8051, PIC18F, ARM",
+    description: "ESP32, ESP32-S3, ESP8266, FreeRTOS",
   },
   {
     icon: Zap,
-    title: "IoT Solutions",
-    description: "MQTT, RS485, LoRa, ESPNOW",
+    title: "Industrial IoT",
+    description: "MQTT, RS485, LoRa, ESPNOW, OTA",
   },
   {
     icon: Code,
-    title: "Multi-Language",
-    description: "C, Python, VHDL, Verilog",
+    title: "Embedded Stack",
+    description: "Embedded C, C++, Python, Protocols",
   },
   {
     icon: Users,
-    title: "Team Leader",
-    description: "Mentoring & Cross-functional",
+    title: "End-to-End Lead",
+    description: "Architecture to field deployment",
   },
 ];
 
@@ -70,13 +70,23 @@ const AboutSection = () => {
                   <span className="text-primary">$</span> cat summary.txt
                 </p>
                 <p className="text-foreground mb-4">
-                  Accomplished <span className="text-primary">Senior Lead Embedded Software Engineer</span> with a strong background in firmware development for IoT devices using <span className="text-accent">ESP32</span> and <span className="text-accent">ESP8266</span> at Innotronix Labs & Trading Ltd.
+                  <span className="text-primary">Senior Lead, Embedded Software Engineer</span> with{" "}
+                  <span className="text-accent">5+ years</span> of embedded firmware development
+                  (May 2021–present) and <span className="text-accent">15+ years</span> of combined
+                  experience in Electronics &amp; Communication—including product firmware delivery,
+                  research, prototyping, and laboratory-oriented engineering.
                 </p>
                 <p className="text-foreground mb-4">
-                  Proficient in <span className="text-primary">Embedded C</span>, with a proven ability to mentor junior engineers and foster cross-functional collaboration. Successful in implementing innovative solutions that enhance product functionality and reliability.
+                  Proven track record managing end-to-end IoT and display-system firmware deployed
+                  across <span className="text-primary">1,000+ industrial sites</span> at BPCL, HPCL,
+                  IOCL, NAYARA, JioBP, IGL, and Indian Railways. Deep hands-on expertise in{" "}
+                  <span className="text-accent">ESP32/ESP32-S3/ESP8266</span>, FreeRTOS, Wi-Fi
+                  (AP/STA), embedded web servers, HTTP API integration, and industrial protocols.
                 </p>
                 <p className="text-foreground">
-                  Successfully transitioned to the embedded systems industry after a <span className="text-accent">14-year academic career</span> as Assistant Professor, qualified <span className="text-primary">GATE</span> multiple times (2008, 2012, 2013, 2014).
+                  Transitioned from <span className="text-accent">13 years</span> in academia into
+                  industrial embedded product development; invited speaker at IIT Roorkee SPARC
+                  Workshop; <span className="text-primary">GATE</span> qualified multiple times.
                 </p>
                 <p className="text-muted-foreground mt-4 cursor-blink">
                   <span className="text-accent">_</span>
@@ -92,7 +102,12 @@ const AboutSection = () => {
               className="flex flex-wrap gap-3"
             >
               <span className="text-xs font-mono text-muted-foreground">Languages:</span>
-              {["English", "Hindi", "Telugu", "Marathi"].map((lang) => (
+              {[
+                "English (Fluent)",
+                "Hindi (Fluent)",
+                "Telugu (Fluent)",
+                "Marathi (Conversational)",
+              ].map((lang) => (
                 <span
                   key={lang}
                   className="px-3 py-1 text-xs font-mono bg-primary/10 text-primary border border-primary/30 rounded"
@@ -147,8 +162,8 @@ const AboutSection = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-lg text-foreground">Sudhir Bussa</h4>
-                  <p className="text-sm text-primary font-mono">Senior Lead - Embedded Software</p>
-                  <p className="text-xs text-muted-foreground mt-1">Innotronix Labs & Trading Ltd</p>
+                  <p className="text-sm text-primary font-mono">Senior Lead, Embedded Software Engineer</p>
+                  <p className="text-xs text-muted-foreground mt-1">Innotronix Labs &amp; Trading Pvt Ltd · Pune</p>
                 </div>
               </div>
               {/* Decorative Circuit */}

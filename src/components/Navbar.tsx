@@ -69,7 +69,7 @@ const Navbar = () => {
                 size="sm"
                 className="bg-primary text-primary-foreground hover:bg-primary/90 font-mono"
               >
-                <a href="/Sudhir_Bussa_Resume.pdf" download>
+                <a href="/SudhirBussa_Resume.pdf" download>
                   Download CV
                 </a>
               </Button>
@@ -114,7 +114,7 @@ const Navbar = () => {
                     asChild
                     className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-mono"
                   >
-                    <a href="/Sudhir_Bussa_Resume.pdf" download>
+                    <a href="/SudhirBussa_Resume.pdf" download>
                       Download CV
                     </a>
                   </Button>

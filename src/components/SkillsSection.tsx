@@ -1,32 +1,56 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { Cpu, Radio, Wrench, Monitor } from "lucide-react";
+import { Cpu, Radio, Wrench, Monitor, Wifi, Layout } from "lucide-react";
 
 const skillCategories = [
   {
     title: "Microcontrollers",
     icon: Cpu,
     color: "primary",
-    skills: ["ESP32", "ESP8266", "8051", "PIC18F", "ARM LPC2148"],
+    skills: ["ESP32", "ESP32-S3", "ESP8266", "ARM Cortex-M", "ARM7 LPC2148", "PIC18F", "8051"],
   },
   {
     title: "Communication Protocols",
     icon: Radio,
     color: "accent",
-    skills: ["RS485", "I2C", "SPI", "Modbus", "MQTT", "ESPNOW", "LoRa"],
+    skills: ["UART", "SPI", "I2C", "RS485", "Modbus RTU", "MQTT"],
   },
   {
     title: "Programming",
     icon: Monitor,
     color: "primary",
-    skills: ["Embedded C", "Assembly", "VHDL", "Verilog", "Python", "Core Java"],
+    skills: ["Embedded C", "C++", "Assembly", "Python"],
   },
   {
-    title: "Tools & IDEs",
+    title: "Wireless & IoT",
+    icon: Wifi,
+    color: "accent",
+    skills: ["Wi-Fi", "ESPNOW", "LoRa", "OTA Updates", "Embedded Web Server", "Remote Monitoring"],
+  },
+  {
+    title: "Displays",
+    icon: Layout,
+    color: "primary",
+    skills: ["DMD (Mono/RGB)", "GLCD", "TFT", "P8/P10 LED", "Seven Segment"],
+  },
+  {
+    title: "Tools & Practices",
     icon: Wrench,
     color: "accent",
-    skills: ["Arduino", "PlatformIO", "Xilinx ISE", "Quartus Prime", "MATLAB", "Keil uVision", "MPLAB", "Git", "Jira"],
+    skills: [
+      "ESP-IDF",
+      "Arduino",
+      "PlatformIO",
+      "Git",
+      "Keil",
+      "MPLAB",
+      "Oscilloscope",
+      "Logic Analyzer",
+      "JTAG/SWD",
+      "RCA",
+      "SDLC",
+    ],
   },
 ];
 
@@ -57,32 +81,36 @@ const SkillsSection = () => {
               key={category.title}
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5, delay: categoryIndex * 0.15 }}
+              transition={{ duration: 0.5, delay: categoryIndex * 0.1 }}
               className="relative group"
             >
-              {/* Chip Card */}
               <div className="chip-card h-full hover:border-primary/50 transition-all duration-300">
-                {/* Header */}
                 <div className="flex items-center gap-3 mb-4">
-                  <div className={`p-2 rounded ${category.color === 'primary' ? 'bg-primary/10 text-primary' : 'bg-accent/10 text-accent'} group-hover:scale-110 transition-transform`}>
+                  <div
+                    className={`p-2 rounded ${
+                      category.color === "primary"
+                        ? "bg-primary/10 text-primary"
+                        : "bg-accent/10 text-accent"
+                    } group-hover:scale-110 transition-transform`}
+                  >
                     <category.icon className="w-6 h-6" />
                   </div>
                   <h3 className="font-bold text-lg text-foreground">{category.title}</h3>
                 </div>
 
-                {/* Skills as Chips */}
                 <div className="flex flex-wrap gap-2">
                   {category.skills.map((skill, skillIndex) => (
                     <motion.span
                       key={skill}
                       initial={{ opacity: 0, scale: 0.8 }}
                       animate={isInView ? { opacity: 1, scale: 1 } : {}}
-                      transition={{ duration: 0.3, delay: categoryIndex * 0.15 + skillIndex * 0.05 }}
+                      transition={{ duration: 0.3, delay: categoryIndex * 0.1 + skillIndex * 0.03 }}
                       className={`
                         px-3 py-1.5 text-sm font-mono rounded border
-                        ${category.color === 'primary' 
-                          ? 'bg-primary/5 border-primary/30 text-primary hover:bg-primary/15' 
-                          : 'bg-accent/5 border-accent/30 text-accent hover:bg-accent/15'
+                        ${
+                          category.color === "primary"
+                            ? "bg-primary/5 border-primary/30 text-primary hover:bg-primary/15"
+                            : "bg-accent/5 border-accent/30 text-accent hover:bg-accent/15"
                         }
                         transition-colors cursor-default
                       `}
@@ -92,7 +120,6 @@ const SkillsSection = () => {
                   ))}
                 </div>
 
-                {/* Decorative Pin Holes */}
                 <div className="absolute top-2 right-2 flex gap-1.5">
                   <span className="w-2 h-2 rounded-full bg-muted-foreground/20" />
                   <span className="w-2 h-2 rounded-full bg-muted-foreground/20" />
@@ -116,12 +143,13 @@ const SkillsSection = () => {
                   <div className="w-16 h-16 rounded-lg bg-primary/10 flex items-center justify-center">
                     <Monitor className="w-8 h-8 text-primary" />
                   </div>
-                  {/* LED Indicator */}
                   <span className="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-accent led-pulse" />
                 </div>
                 <div>
                   <h3 className="font-bold text-lg text-foreground">Operating Systems / RTOS</h3>
-                  <p className="text-sm text-muted-foreground font-mono">System-level expertise</p>
+                  <p className="text-sm text-muted-foreground font-mono">
+                    FreeRTOS tasks, queues, mutex, dual-core pinning
+                  </p>
                 </div>
               </div>
 
@@ -137,7 +165,6 @@ const SkillsSection = () => {
                     <div className="px-6 py-3 bg-secondary rounded-lg border border-border hover:border-primary/50 transition-all cursor-default">
                       <span className="font-mono text-foreground">{os}</span>
                     </div>
-                    {/* Pin Connectors */}
                     <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 flex gap-1">
                       <span className="w-1 h-2 bg-primary/50 rounded-b" />
                       <span className="w-1 h-2 bg-primary/50 rounded-b" />
@@ -148,8 +175,11 @@ const SkillsSection = () => {
               </div>
             </div>
 
-            {/* Circuit Decoration */}
-            <svg className="absolute bottom-0 left-0 w-full h-8 opacity-20" viewBox="0 0 800 30" preserveAspectRatio="none">
+            <svg
+              className="absolute bottom-0 left-0 w-full h-8 opacity-20"
+              viewBox="0 0 800 30"
+              preserveAspectRatio="none"
+            >
               <path
                 d="M0 15 H200 L220 5 H300 L320 15 H500 L520 25 H600 L620 15 H800"
                 stroke="hsl(var(--primary))"

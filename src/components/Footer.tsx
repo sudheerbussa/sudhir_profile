@@ -20,7 +20,7 @@ const Footer = () => {
               </span>
             </div>
             <p className="text-sm text-muted-foreground mb-4">
-              Embedded Systems Engineer specializing in IoT firmware development with ESP32, ESP8266, and industrial communication protocols.
+              Senior Lead, Embedded Software Engineer — Industrial IoT and display firmware on ESP32/ESP8266 and FreeRTOS, deployed across Oil &amp; Gas retail and Indian Railways.
             </p>
             <div className="flex items-center gap-1">
               <span className="w-2 h-2 rounded-full bg-accent led-pulse" />

@@ -129,7 +129,7 @@ const HeroSection = () => {
               className="text-xl md:text-2xl text-muted-foreground mb-6 font-mono"
             >
               <span className="text-primary">&#123;</span>
-              {" "}Embedded Systems Engineer <span className="text-accent">/</span> IoT Developer{" "}
+              {" "}Senior Lead, Embedded Software Engineer{" "}
               <span className="text-primary">&#125;</span>
             </motion.p>
 
@@ -139,9 +139,10 @@ const HeroSection = () => {
               transition={{ duration: 0.6, delay: 0.5 }}
               className="text-muted-foreground mb-8 text-lg"
             >
-              Crafting firmware solutions for IoT devices with ESP32, STM32, and beyond.
+              Industrial IoT &amp; display firmware on ESP32/ESP8266 and FreeRTOS —
+              deployed across 1,000+ sites at Oil &amp; Gas retailers and Indian Railways.
               <br />
-              14+ years bridging academia and industry.
+              5+ years embedded firmware · 15+ years combined ECE experience.
             </motion.p>
 
             {/* Contact Info */}
@@ -163,7 +164,7 @@ const HeroSection = () => {
                 className="flex items-center gap-2 text-muted-foreground hover:text-accent transition-colors font-mono text-sm"
               >
                 <Phone className="w-4 h-4" />
-                +91 8055292935
+                +91-805-529-2935
               </a>
             </motion.div>
 
@@ -179,7 +180,7 @@ const HeroSection = () => {
                 size="lg"
                 className="bg-primary text-primary-foreground hover:bg-primary/90 glow-primary font-mono group"
               >
-                <a href="/Sudhir_Bussa_Resume.pdf" download>
+                <a href="/SudhirBussa_Resume.pdf" download>
                   <Download className="w-4 h-4 mr-2 group-hover:animate-bounce" />
                   Download Resume
                 </a>

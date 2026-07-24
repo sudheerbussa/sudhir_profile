@@ -1,63 +1,85 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { Monitor, Radio, Thermometer, Clock, Gauge, Train, Fuel } from "lucide-react";
+import { Monitor, Clock, Gauge, Train, Fuel, KeyRound, Cloud } from "lucide-react";
 
 const projects = [
   {
-    title: "JioBP EPS System",
-    description: "Designed firmware for Totem Controller (ESP32S3) and EPS modules for electronic price display at retail outlets.",
-    technologies: ["ESP32S3", "GLCD 128x64", "Embedded C"],
-    outcomes: ["Successfully integrated complex GLCD interface", "Deployed at retail outlets"],
+    title: "DMD Display & IoT Boards",
+    description:
+      "Monochrome and RGB DMD firmware, GPS clock, weather monitoring, and stock board with Wi-Fi AP/STA and HTTP API integration for Smart Logic Technologies.",
+    technologies: ["ESP32", "ESP32-S3", "DMD", "Wi-Fi", "HTTP", "Embedded Web"],
+    outcomes: [
+      "Reliable display refresh & content rendering",
+      "MCU-hosted web apps for config & monitoring",
+    ],
+    icon: Monitor,
+    color: "primary",
+  },
+  {
+    title: "Activity Management System (AMS)",
+    description:
+      "IoT Access Control and Key Management firmware for JioBP retail outlets with RFID, fingerprint, TFT, and electromechanical latches.",
+    technologies: ["ESP32", "RS485", "LF/HF RFID", "TFT", "Fingerprint"],
+    outcomes: [
+      "Real-time authentication workflows at JioBP",
+      "Custom RS485 protocol for noisy industrial sites",
+    ],
+    icon: KeyRound,
+    color: "accent",
+  },
+  {
+    title: "Electronic Price Sign (EPS)",
+    description:
+      "FreeRTOS-based EPS firmware for domestic and international fuel retail (BPCL, JioBP, NAYARA, Dubai) with web price management and OTA.",
+    technologies: ["ESP32S3", "ESP8266", "FreeRTOS", "GLCD", "LoRa", "OTA"],
+    outcomes: [
+      "Deployed across domestic & international sites",
+      "Adaptive brightness, sensors, RS485 & LoRa",
+    ],
     icon: Gauge,
     color: "primary",
   },
   {
-    title: "PAPIS for Indian Railways",
-    description: "Developed firmware for Side Destination Boards (128X16 P8 LED displays) with multi-language support for train details.",
-    technologies: ["ESP32S3", "FreeRTOS", "LoRa", "RS485", "LED P8"],
-    outcomes: ["Multi-language Indian language support", "Real-time updates via RF communication"],
+    title: "PAPIS – Indian Railways",
+    description:
+      "Multilingual Side Destination Board firmware using ESP32S3 and P8 LED displays for passenger announcement and information systems.",
+    technologies: ["ESP32S3", "P8 LED", "FreeRTOS", "Multi-language"],
+    outcomes: [
+      "Real-time train info on public infrastructure",
+      "Field-validated continuous-operation stability",
+    ],
     icon: Train,
     color: "accent",
   },
   {
-    title: "HPCL RPDU System",
-    description: "Created firmware for P10 LED displays (96x32) using ESP8266 for HPCL retail outlets Rate Product Display Units.",
-    technologies: ["ESP8266", "ESPNOW", "RS485", "P10 LED"],
-    outcomes: ["Multi-language scrolling", "Seamless protocol integration"],
+    title: "Retail Product Display Unit (RPDU)",
+    description:
+      "Multilingual P10 LED display systems for Oil & Gas retail clients nationwide (IOCL, BPCL, HPCL, MRPL, NAYARA, AGCL, AG&P, IGL).",
+    technologies: ["ESP32", "P10 LED", "ESPNOW", "RS485", "FreeRTOS"],
+    outcomes: [
+      "Distributed display sync & fault recovery",
+      "Client-specific firmware variants & branding",
+    ],
     icon: Fuel,
     color: "primary",
   },
   {
-    title: "NAYARA & IOCL RPDU Systems",
-    description: "Developed firmware for P10 LED displays in multiple configurations for retail outlets.",
-    technologies: ["ESP8266", "ESPNOW", "RS485", "Modbus"],
-    outcomes: ["Flexible display configurations", "Reliable communication"],
-    icon: Monitor,
-    color: "accent",
-  },
-  {
-    title: "3-Digit EPS System",
-    description: "Developed firmware for seven-segment displays (ESP32S3) for Dubai-based clients with web interface control.",
-    technologies: ["ESP32S3", "Web Interface", "RS485", "ESPNOW"],
-    outcomes: ["Remote price updates", "Brightness control via web"],
-    icon: Gauge,
-    color: "primary",
-  },
-  {
-    title: "GNSS Based Time Display",
-    description: "Firmware for time and date display using GNSS module and P10 DMDs in 2x2 configuration.",
-    technologies: ["GNSS Module", "P10 DMD", "Serial Communication"],
-    outcomes: ["Accurate real-time clock", "Synchronized LED panels"],
+    title: "GPS Clock & Weather Boards",
+    description:
+      "ESP32-based information display products with live time synchronization, sensor acquisition, and API-driven weather data presentation.",
+    technologies: ["ESP32", "GPS", "Sensors", "Wi-Fi", "HTTP"],
+    outcomes: ["Accurate GNSS-synced time display", "Live weather feeds via REST APIs"],
     icon: Clock,
     color: "accent",
   },
   {
-    title: "Air Quality Parameter Display",
-    description: "Real-time air quality monitoring displaying temperature, humidity, PM10, PM2.5, and AQI data.",
-    technologies: ["Modbus", "API Integration", "RGB P10 LED", "ESP32"],
-    outcomes: ["Dual data acquisition", "Multiple display variants"],
-    icon: Thermometer,
+    title: "Stock Board + Embedded Web",
+    description:
+      "Stock ticker/display board firmware fetching market data via HTTP and hosting a microcontroller web app for configuration and content management.",
+    technologies: ["ESP32-S3", "Wi-Fi AP/STA", "REST API", "Embedded Web"],
+    outcomes: ["Remote content updates", "On-device config & monitoring UI"],
+    icon: Cloud,
     color: "primary",
   },
 ];
@@ -89,30 +111,31 @@ const ProjectsSection = () => {
               transition={{ duration: 0.5, delay: index * 0.1 }}
               className="group"
             >
-              <div className="h-full chip-card hover:border-primary/50 transition-all duration-300 hover:-translate-y-2">
-                {/* Header */}
+              <div className="h-full chip-card hover:border-primary/50 transition-all duration-300 hover:-translate-y-2 relative">
                 <div className="flex items-start justify-between mb-4">
-                  <div className={`p-3 rounded-lg ${project.color === 'primary' ? 'bg-primary/10 text-primary' : 'bg-accent/10 text-accent'} group-hover:scale-110 transition-transform`}>
+                  <div
+                    className={`p-3 rounded-lg ${
+                      project.color === "primary"
+                        ? "bg-primary/10 text-primary"
+                        : "bg-accent/10 text-accent"
+                    } group-hover:scale-110 transition-transform`}
+                  >
                     <project.icon className="w-6 h-6" />
                   </div>
-                  {/* Status LED */}
                   <div className="flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-accent led-pulse" />
                     <span className="text-xs font-mono text-muted-foreground">DEPLOYED</span>
                   </div>
                 </div>
 
-                {/* Title */}
                 <h3 className="font-bold text-lg text-foreground mb-2 group-hover:text-primary transition-colors">
                   {project.title}
                 </h3>
 
-                {/* Description */}
                 <p className="text-sm text-muted-foreground mb-4 line-clamp-3">
                   {project.description}
                 </p>
 
-                {/* Technologies */}
                 <div className="flex flex-wrap gap-1.5 mb-4">
                   {project.technologies.map((tech) => (
                     <span
@@ -124,7 +147,6 @@ const ProjectsSection = () => {
                   ))}
                 </div>
 
-                {/* Outcomes */}
                 <div className="border-t border-border pt-4">
                   <p className="text-xs font-mono text-primary mb-2">// Outcomes</p>
                   <ul className="space-y-1">
@@ -137,7 +159,6 @@ const ProjectsSection = () => {
                   </ul>
                 </div>
 
-                {/* Decorative Circuit Line */}
                 <div className="absolute bottom-0 left-0 w-full h-0.5 bg-gradient-to-r from-transparent via-primary/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
             </motion.div>

@@ -5,23 +5,21 @@ import { GraduationCap, Award, Trophy } from "lucide-react";
 
 const education = [
   {
-    degree: "M.Tech Electronics (Computer)",
-    institution: "College of Engineering, Pune",
-    year: "2013",
-    grade: "CGPA: 7.11",
+    degree: "Master of Technology (M.Tech) in Electronics (Computer)",
+    institution: "COEP Technological University",
   },
   {
-    degree: "B.Tech (Electronics & Communication Engineering)",
-    institution: "Vignan's Engineering College, Vadlamudi",
-    year: "2008",
-    grade: "64%",
+    degree: "Bachelor of Technology (B.Tech) in Electronics & Communication Engineering",
+    institution: "Vignan's Engineering College, Vignan's University",
   },
 ];
 
 const achievements = [
-  "Successfully transitioned to embedded systems industry after 14-year academic career",
-  "Qualified GATE multiple times (2008, 2012, 2013, 2014)",
-  "Received awards for academic excellence and cultural achievements",
+  "Led firmware releases for 15+ embedded products deployed across 1,000+ industrial sites nationwide",
+  "Reduced field failures by approximately 40% through systematic debugging and reliability improvements",
+  "Invited Speaker at IIT Roorkee SPARC Workshop for Embedded Systems and Real-Time Firmware Development",
+  "Published 11 peer-reviewed research papers; GATE qualified multiple times",
+  "Successfully transitioned from 13 years of academia into industrial embedded product development",
 ];
 
 const EducationSection = () => {
@@ -52,27 +50,18 @@ const EducationSection = () => {
                 transition={{ duration: 0.5, delay: index * 0.2 }}
                 className="group"
               >
-                <div className="chip-card hover:border-primary/50 transition-all duration-300">
+                <div className="chip-card hover:border-primary/50 transition-all duration-300 relative">
                   <div className="flex items-start gap-4">
-                    {/* Icon */}
                     <div className="p-3 rounded-lg bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-colors flex-shrink-0">
                       <GraduationCap className="w-6 h-6" />
                     </div>
 
-                    {/* Content */}
                     <div className="flex-1">
-                      <div className="flex items-center justify-between mb-2">
-                        <span className="text-xs font-mono text-accent">{edu.year}</span>
-                        <span className="px-2 py-0.5 text-xs font-mono bg-accent/10 text-accent rounded border border-accent/30">
-                          {edu.grade}
-                        </span>
-                      </div>
                       <h3 className="font-bold text-foreground mb-1">{edu.degree}</h3>
                       <p className="text-sm text-muted-foreground">{edu.institution}</p>
                     </div>
                   </div>
 
-                  {/* Circuit Decoration */}
                   <div className="absolute bottom-2 right-2 opacity-10 group-hover:opacity-30 transition-opacity">
                     <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
                       <path
@@ -97,18 +86,16 @@ const EducationSection = () => {
             transition={{ duration: 0.5, delay: 0.3 }}
           >
             <div className="chip-card h-full">
-              {/* Header */}
               <div className="flex items-center gap-3 mb-6">
                 <div className="p-3 rounded-lg bg-accent/10 text-accent">
                   <Trophy className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-lg text-foreground">Achievements</h3>
+                  <h3 className="font-bold text-lg text-foreground">Key Achievements</h3>
                   <p className="text-xs text-muted-foreground font-mono">// Career milestones</p>
                 </div>
               </div>
 
-              {/* Achievement List */}
               <div className="space-y-4">
                 {achievements.map((achievement, index) => (
                   <motion.div
@@ -124,7 +111,6 @@ const EducationSection = () => {
                 ))}
               </div>
 
-              {/* GATE Badge */}
               <motion.div
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={isInView ? { opacity: 1, scale: 1 } : {}}
@@ -133,11 +119,13 @@ const EducationSection = () => {
               >
                 <div className="flex items-center justify-between">
                   <div>
-                    <p className="text-xs font-mono text-primary mb-1">GATE QUALIFIED</p>
-                    <p className="text-sm text-muted-foreground">4x Qualifier (2008, 2012, 2013, 2014)</p>
+                    <p className="text-xs font-mono text-primary mb-1">SCALE</p>
+                    <p className="text-sm text-muted-foreground">
+                      15+ products · 1,000+ industrial deployments
+                    </p>
                   </div>
                   <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center">
-                    <span className="text-2xl font-bold text-primary">4x</span>
+                    <span className="text-lg font-bold text-primary">1K+</span>
                   </div>
                 </div>
               </motion.div>
