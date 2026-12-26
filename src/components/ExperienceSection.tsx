@@ -12,7 +12,7 @@ const experiences = [
     description: [
       "Led firmware architecture, development, and production releases for 15+ embedded products deployed across 1,000+ industrial sites for Oil & Gas retailers (BPCL, HPCL, IOCL, NAYARA, JioBP, IGL), Indian Railways, and a Dubai client",
       "Reduced field failures by ~40% through root-cause analysis, OTA firmware updates, watchdog/recovery hardening, and reliability engineering in electrically noisy industrial environments",
-      "Built multi-node ESP32/ESP32-S3 industrial IoT gateways and hubs with RS485/Modbus RTU dispensers and ATG probes, BLE POS integration, and mesh networking",
+      "Built multi-node ESP32/ESP32-S3 industrial IoT gateways and hubs with RS485/Modbus RTU dispensers and ATG probes, BLE POS integration, mesh networking, USB, Cellular PPP, and SoftAP",
       "Implemented MQTT cloud sync via SIM module integration, local SQLite storage, embedded web servers, and remote monitoring",
     ],
   },

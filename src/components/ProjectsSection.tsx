@@ -7,8 +7,8 @@ const projects = [
   {
     title: "Industrial IoT Gateways & Hubs",
     description:
-      "Multi-node ESP32/ESP32-S3 gateways and hubs at Innotronix Labs, with RS485/Modbus RTU dispensers and ATG probes, BLE POS integration, and mesh networking.",
-    technologies: ["ESP32", "ESP32-S3", "Modbus RTU", "RS485", "BLE", "Mesh Network"],
+      "Multi-node ESP32/ESP32-S3 gateways and hubs at Innotronix Labs, with RS485/Modbus RTU dispensers and ATG probes, BLE POS integration, mesh networking, USB, Cellular PPP, and SoftAP.",
+    technologies: ["ESP32", "ESP32-S3", "Modbus RTU", "RS485", "BLE", "Mesh Network", "USB", "PPP", "SoftAP"],
     outcomes: [
       "Field-deployed industrial telemetry and control",
       "Dispenser, ATG, and POS connectivity on site",

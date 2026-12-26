@@ -40,6 +40,9 @@ const skillCategories = [
       "BLE",
       "Mesh Network",
       "SIM Module Integration",
+      "USB",
+      "PPP",
+      "SoftAP",
     ],
   },
   {
