@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ChevronDown, Download, Mail, Phone } from "lucide-react";
+import { ChevronDown, Download, Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import profileImage from "@/assets/profile.png";
 import { Button } from "@/components/ui/button";
 
@@ -136,13 +136,25 @@ const HeroSection = () => {
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.45 }}
+              className="text-base md:text-lg text-primary/90 font-mono mb-4"
+            >
+              Industrial IoT &amp; Firmware Architect
+              <span className="block text-sm text-muted-foreground mt-1">
+                ESP32 · FreeRTOS · Modbus RTU · MQTT · OTA
+              </span>
+            </motion.p>
+
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.5 }}
               className="text-muted-foreground mb-8 text-lg"
             >
-              Industrial IoT &amp; display firmware on ESP32/ESP8266 and FreeRTOS —
-              deployed across 1,000+ sites at Oil &amp; Gas retailers and Indian Railways.
-              <br />
-              5+ years embedded firmware · 15+ years combined ECE experience.
+              5+ years of hands-on embedded firmware and Industrial IoT product delivery,
+              plus 13 years of academia. Field-deployed gateways, telemetry systems, and
+              embedded products across Oil &amp; Gas retail, Indian Railways, and
+              international sites.
             </motion.p>
 
             {/* Contact Info */}
@@ -152,6 +164,10 @@ const HeroSection = () => {
               transition={{ duration: 0.6, delay: 0.6 }}
               className="flex flex-wrap justify-center lg:justify-start gap-4 mb-8"
             >
+              <span className="flex items-center gap-2 text-muted-foreground font-mono text-sm">
+                <MapPin className="w-4 h-4" />
+                Pune, Maharashtra, India
+              </span>
               <a
                 href="mailto:sahasudheer@gmail.com"
                 className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors font-mono text-sm"
@@ -164,7 +180,16 @@ const HeroSection = () => {
                 className="flex items-center gap-2 text-muted-foreground hover:text-accent transition-colors font-mono text-sm"
               >
                 <Phone className="w-4 h-4" />
-                +91-805-529-2935
+                +91-8055292935
+              </a>
+              <a
+                href="https://www.linkedin.com/in/sudhir-bussa-93a57922/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors font-mono text-sm"
+              >
+                <Linkedin className="w-4 h-4" />
+                LinkedIn
               </a>
             </motion.div>
 

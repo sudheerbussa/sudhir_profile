@@ -5,21 +5,23 @@ import { GraduationCap, Award, Trophy } from "lucide-react";
 
 const education = [
   {
-    degree: "Master of Technology (M.Tech) in Electronics (Computer)",
+    degree: "M.Tech in Electronics (Computer)",
     institution: "COEP Technological University",
+    period: "2008 – 2013",
   },
   {
-    degree: "Bachelor of Technology (B.Tech) in Electronics & Communication Engineering",
-    institution: "Vignan's Engineering College, Vignan's University",
+    degree: "B.Tech in Electronics & Communication Engineering (ECE)",
+    institution: "Vignan's University",
+    period: "2004 – 2008",
   },
 ];
 
 const achievements = [
-  "Led firmware releases for 15+ embedded products deployed across 1,000+ industrial sites nationwide",
-  "Reduced field failures by approximately 40% through systematic debugging and reliability improvements",
-  "Invited Speaker at IIT Roorkee SPARC Workshop for Embedded Systems and Real-Time Firmware Development",
-  "Published 11 peer-reviewed research papers; GATE qualified multiple times",
-  "Successfully transitioned from 13 years of academia into industrial embedded product development",
+  "At Innotronix Labs, led firmware releases for 15+ embedded products deployed across 1,000+ industrial sites",
+  "At Innotronix Labs, reduced field failures by ~40% through root-cause analysis, OTA updates, and reliability engineering",
+  "Invited Speaker – Embedded Systems, IIT Roorkee SPARC Workshop (Dec 2025)",
+  "Published 11 peer-reviewed papers; GATE qualified multiple times",
+  "13 years as Assistant Professor, plus 5+ years of embedded firmware and Industrial IoT product delivery",
 ];
 
 const EducationSection = () => {
@@ -59,6 +61,7 @@ const EducationSection = () => {
                     <div className="flex-1">
                       <h3 className="font-bold text-foreground mb-1">{edu.degree}</h3>
                       <p className="text-sm text-muted-foreground">{edu.institution}</p>
+                      <p className="text-xs font-mono text-primary mt-2">{edu.period}</p>
                     </div>
                   </div>
 
@@ -119,9 +122,9 @@ const EducationSection = () => {
               >
                 <div className="flex items-center justify-between">
                   <div>
-                    <p className="text-xs font-mono text-primary mb-1">SCALE</p>
+                    <p className="text-xs font-mono text-primary mb-1">INNOTRONIX LABS</p>
                     <p className="text-sm text-muted-foreground">
-                      15+ products · 1,000+ industrial deployments
+                      15+ products · 1,000+ industrial sites · ~40% fewer field failures
                     </p>
                   </div>
                   <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center">
