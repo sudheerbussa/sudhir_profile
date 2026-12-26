@@ -5,56 +5,69 @@ import { Cpu, Radio, Wrench, Monitor, Wifi, Layout } from "lucide-react";
 
 const skillCategories = [
   {
-    title: "Microcontrollers",
-    icon: Cpu,
-    color: "primary",
-    skills: ["ESP32", "ESP32-S3", "ESP8266", "ARM Cortex-M", "ARM7 LPC2148", "PIC18F", "8051"],
-  },
-  {
-    title: "Communication Protocols",
-    icon: Radio,
-    color: "accent",
-    skills: ["UART", "SPI", "I2C", "RS485", "Modbus RTU", "MQTT"],
-  },
-  {
-    title: "Programming",
+    title: "Languages",
     icon: Monitor,
     color: "primary",
     skills: ["Embedded C", "C++", "Assembly", "Python"],
   },
   {
-    title: "Wireless & IoT",
-    icon: Wifi,
+    title: "MCUs / Platforms",
+    icon: Cpu,
     color: "accent",
-    skills: ["Wi-Fi", "ESPNOW", "LoRa", "OTA Updates", "Embedded Web Server", "Remote Monitoring"],
+    skills: ["ESP32", "ESP32-S3", "ESP8266", "ARM Cortex-M", "ARM7 LPC2148", "PIC18F", "8051"],
+  },
+  {
+    title: "RTOS & Firmware",
+    icon: Wifi,
+    color: "primary",
+    skills: ["FreeRTOS", "OTA Updates", "Embedded Web Server", "Remote Monitoring", "SQLite"],
+  },
+  {
+    title: "Protocols & Connectivity",
+    icon: Radio,
+    color: "accent",
+    skills: [
+      "UART",
+      "SPI",
+      "I2C",
+      "RS485",
+      "Modbus RTU",
+      "MQTT",
+      "HTTP/REST",
+      "Wi-Fi",
+      "ESP-NOW",
+      "LoRa",
+      "BLE",
+      "Mesh Network",
+      "SIM Module Integration",
+    ],
   },
   {
     title: "Displays",
     icon: Layout,
     color: "primary",
-    skills: ["DMD (Mono/RGB)", "GLCD", "TFT", "P8/P10 LED", "Seven Segment"],
+    skills: ["DMD", "GLCD", "TFT", "P8/P10 LED", "Seven-Segment"],
   },
   {
-    title: "Tools & Practices",
+    title: "Tools & Hardware Debug",
     icon: Wrench,
     color: "accent",
     skills: [
       "ESP-IDF",
-      "Arduino",
       "PlatformIO",
       "Git",
+      "VS Code",
+      "Cursor",
       "Keil",
       "MPLAB",
       "Oscilloscope",
       "Logic Analyzer",
       "JTAG/SWD",
-      "RCA",
-      "SDLC",
     ],
   },
 ];
 
-const osRtos = ["Linux", "Windows", "FreeRTOS"];
+const firmwareStack = ["FreeRTOS", "OTA Updates", "SQLite", "Embedded Web Server"];
 
 const SkillsSection = () => {
   const ref = useRef(null);
@@ -129,7 +142,7 @@ const SkillsSection = () => {
           ))}
         </div>
 
-        {/* OS/RTOS Section */}
+        {/* Firmware stack highlight */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
@@ -146,24 +159,24 @@ const SkillsSection = () => {
                   <span className="absolute -top-1 -right-1 w-3 h-3 rounded-full bg-accent led-pulse" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-lg text-foreground">Operating Systems / RTOS</h3>
+                  <h3 className="font-bold text-lg text-foreground">RTOS &amp; Firmware</h3>
                   <p className="text-sm text-muted-foreground font-mono">
-                    FreeRTOS tasks, queues, mutex, dual-core pinning
+                    FreeRTOS, OTA updates, embedded web servers, remote monitoring, SQLite
                   </p>
                 </div>
               </div>
 
               <div className="flex flex-wrap gap-3">
-                {osRtos.map((os, index) => (
+                {firmwareStack.map((item, index) => (
                   <motion.div
-                    key={os}
+                    key={item}
                     initial={{ opacity: 0, x: 20 }}
                     animate={isInView ? { opacity: 1, x: 0 } : {}}
                     transition={{ duration: 0.4, delay: 0.7 + index * 0.1 }}
                     className="relative group/os"
                   >
                     <div className="px-6 py-3 bg-secondary rounded-lg border border-border hover:border-primary/50 transition-all cursor-default">
-                      <span className="font-mono text-foreground">{os}</span>
+                      <span className="font-mono text-foreground">{item}</span>
                     </div>
                     <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 flex gap-1">
                       <span className="w-1 h-2 bg-primary/50 rounded-b" />

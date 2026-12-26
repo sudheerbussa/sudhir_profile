@@ -12,22 +12,23 @@ const Index = () => {
   return (
     <>
       <Helmet>
-        <title>Sudhir Bussa | Embedded Systems Engineer & IoT Developer</title>
+        <title>Sudhir Bussa | Senior Lead, Embedded Software Engineer</title>
         <meta
           name="description"
-          content="Portfolio of Sudhir Bussa - Senior Embedded Systems Engineer specializing in ESP32, ESP8266, firmware development, and IoT solutions with 14+ years of experience."
+          content="Portfolio of Sudhir Bussa — Senior Lead, Embedded Software Engineer and Industrial IoT & Firmware Architect in Pune. ESP32, FreeRTOS, Modbus RTU, MQTT, and OTA firmware for field-deployed industrial products."
         />
         <meta
           name="keywords"
-          content="Embedded Systems, IoT, ESP32, ESP8266, Firmware Developer, Embedded C, RTOS, Hardware Engineer"
+          content="Sudhir Bussa, Embedded Software Engineer, Industrial IoT, Firmware Architect, ESP32, ESP32-S3, FreeRTOS, Modbus RTU, MQTT, OTA, Pune"
         />
-        <meta property="og:title" content="Sudhir Bussa | Embedded Systems Engineer" />
+        <meta property="og:title" content="Sudhir Bussa | Senior Lead, Embedded Software Engineer" />
         <meta
           property="og:description"
-          content="Senior Embedded Systems Engineer specializing in IoT firmware development with ESP32, ESP8266, and industrial protocols."
+          content="Industrial IoT & Firmware Architect specializing in ESP32, FreeRTOS, Modbus RTU, MQTT, and OTA. Field-deployed gateways and embedded products across Oil & Gas retail, Indian Railways, and international sites."
         />
         <meta property="og:type" content="website" />
-        <link rel="canonical" href="https://sudhirbussa.dev" />
+        <meta property="og:url" content="https://sudhir-profile.vercel.app" />
+        <link rel="canonical" href="https://sudhir-profile.vercel.app" />
       </Helmet>
 
       <main className="min-h-screen bg-background text-foreground overflow-x-hidden">

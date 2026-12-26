@@ -7,23 +7,23 @@ import profileImage from "@/assets/profile.png";
 const highlights = [
   {
     icon: Cpu,
-    title: "Firmware Expert",
-    description: "ESP32, ESP32-S3, ESP8266, FreeRTOS",
+    title: "Firmware Architect",
+    description: "ESP32, ESP32-S3, FreeRTOS, OTA",
   },
   {
     icon: Zap,
     title: "Industrial IoT",
-    description: "MQTT, RS485, LoRa, ESPNOW, OTA",
+    description: "Modbus RTU, MQTT, RS485, BLE, Mesh",
   },
   {
     icon: Code,
     title: "Embedded Stack",
-    description: "Embedded C, C++, Python, Protocols",
+    description: "Embedded C, C++, Assembly, Python",
   },
   {
     icon: Users,
-    title: "End-to-End Lead",
-    description: "Architecture to field deployment",
+    title: "Teaching & Delivery",
+    description: "Workshops, labs, field deployment",
   },
 ];
 
@@ -70,23 +70,26 @@ const AboutSection = () => {
                   <span className="text-primary">$</span> cat summary.txt
                 </p>
                 <p className="text-foreground mb-4">
-                  <span className="text-primary">Senior Lead, Embedded Software Engineer</span> with{" "}
-                  <span className="text-accent">5+ years</span> of embedded firmware development
-                  (May 2021–present) and <span className="text-accent">15+ years</span> of combined
-                  experience in Electronics &amp; Communication—including product firmware delivery,
-                  research, prototyping, and laboratory-oriented engineering.
+                  <span className="text-primary">Senior Lead, Embedded Software Engineer</span> and{" "}
+                  <span className="text-accent">Industrial IoT &amp; Firmware Architect</span> with{" "}
+                  <span className="text-accent">5+ years</span> of hands-on embedded firmware and
+                  Industrial IoT product delivery across Innotronix Labs and Smart Logic
+                  Technologies, plus <span className="text-accent">13 years</span> of academia as
+                  Assistant Professor.
                 </p>
                 <p className="text-foreground mb-4">
-                  Proven track record managing end-to-end IoT and display-system firmware deployed
-                  across <span className="text-primary">1,000+ industrial sites</span> at BPCL, HPCL,
-                  IOCL, NAYARA, JioBP, IGL, and Indian Railways. Deep hands-on expertise in{" "}
-                  <span className="text-accent">ESP32/ESP32-S3/ESP8266</span>, FreeRTOS, Wi-Fi
-                  (AP/STA), embedded web servers, HTTP API integration, and industrial protocols.
+                  Builds reliable, field-deployed Industrial IoT gateways, telemetry systems, and
+                  embedded products. At Innotronix Labs, led firmware for{" "}
+                  <span className="text-primary">15+ embedded products</span> across{" "}
+                  <span className="text-primary">1,000+ industrial sites</span> for Oil &amp; Gas
+                  retailers (BPCL, HPCL, IOCL, NAYARA, JioBP, IGL), Indian Railways, and a Dubai
+                  client, reducing field failures by <span className="text-accent">~40%</span>.
                 </p>
                 <p className="text-foreground">
-                  Transitioned from <span className="text-accent">13 years</span> in academia into
-                  industrial embedded product development; invited speaker at IIT Roorkee SPARC
-                  Workshop; <span className="text-primary">GATE</span> qualified multiple times.
+                  Hands-on with ESP32/ESP32-S3, FreeRTOS, Modbus RTU, MQTT, and OTA. Also uses
+                  modern AI-assisted engineering tools such as Cursor, and facilitates technical
+                  teaching and workshops. Invited speaker at IIT Roorkee SPARC Workshop;{" "}
+                  <span className="text-primary">GATE</span> qualified multiple times.
                 </p>
                 <p className="text-muted-foreground mt-4 cursor-blink">
                   <span className="text-accent">_</span>
@@ -163,7 +166,7 @@ const AboutSection = () => {
                 <div>
                   <h4 className="font-bold text-lg text-foreground">Sudhir Bussa</h4>
                   <p className="text-sm text-primary font-mono">Senior Lead, Embedded Software Engineer</p>
-                  <p className="text-xs text-muted-foreground mt-1">Innotronix Labs &amp; Trading Pvt Ltd · Pune</p>
+                  <p className="text-xs text-muted-foreground mt-1">Innotronix Labs &amp; Trading Pvt Ltd · Pune, Maharashtra, India</p>
                 </div>
               </div>
               {/* Decorative Circuit */}

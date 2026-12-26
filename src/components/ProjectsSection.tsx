@@ -1,86 +1,80 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { Monitor, Clock, Gauge, Train, Fuel, KeyRound, Cloud } from "lucide-react";
+import { Monitor, Clock, Gauge, Train, Fuel, Cloud } from "lucide-react";
 
 const projects = [
   {
-    title: "DMD Display & IoT Boards",
+    title: "Industrial IoT Gateways & Hubs",
     description:
-      "Monochrome and RGB DMD firmware, GPS clock, weather monitoring, and stock board with Wi-Fi AP/STA and HTTP API integration for Smart Logic Technologies.",
-    technologies: ["ESP32", "ESP32-S3", "DMD", "Wi-Fi", "HTTP", "Embedded Web"],
+      "Multi-node ESP32/ESP32-S3 industrial IoT gateways and hubs at Innotronix Labs, with RS485/Modbus RTU dispensers and ATG probes, BLE POS integration, and mesh networking.",
+    technologies: ["ESP32", "ESP32-S3", "Modbus RTU", "RS485", "BLE", "Mesh Network"],
     outcomes: [
-      "Reliable display refresh & content rendering",
-      "MCU-hosted web apps for config & monitoring",
-    ],
-    icon: Monitor,
-    color: "primary",
-  },
-  {
-    title: "Activity Management System (AMS)",
-    description:
-      "IoT Access Control and Key Management firmware for JioBP retail outlets with RFID, fingerprint, TFT, and electromechanical latches.",
-    technologies: ["ESP32", "RS485", "LF/HF RFID", "TFT", "Fingerprint"],
-    outcomes: [
-      "Real-time authentication workflows at JioBP",
-      "Custom RS485 protocol for noisy industrial sites",
-    ],
-    icon: KeyRound,
-    color: "accent",
-  },
-  {
-    title: "Electronic Price Sign (EPS)",
-    description:
-      "FreeRTOS-based EPS firmware for domestic and international fuel retail (BPCL, JioBP, NAYARA, Dubai) with web price management and OTA.",
-    technologies: ["ESP32S3", "ESP8266", "FreeRTOS", "GLCD", "LoRa", "OTA"],
-    outcomes: [
-      "Deployed across domestic & international sites",
-      "Adaptive brightness, sensors, RS485 & LoRa",
+      "Field-deployed industrial telemetry and control",
+      "Dispenser, ATG, and POS connectivity on site",
     ],
     icon: Gauge,
     color: "primary",
   },
   {
-    title: "PAPIS – Indian Railways",
+    title: "MQTT Cloud Sync & Remote Monitoring",
     description:
-      "Multilingual Side Destination Board firmware using ESP32S3 and P8 LED displays for passenger announcement and information systems.",
-    technologies: ["ESP32S3", "P8 LED", "FreeRTOS", "Multi-language"],
+      "Gateway firmware with MQTT cloud sync via SIM module integration, local SQLite storage, embedded web servers, and remote monitoring for industrial sites.",
+    technologies: ["MQTT", "SIM Module Integration", "SQLite", "Embedded Web Server", "OTA"],
     outcomes: [
-      "Real-time train info on public infrastructure",
-      "Field-validated continuous-operation stability",
+      "Cloud telemetry with local data retention",
+      "Remote monitoring and OTA firmware updates",
     ],
-    icon: Train,
+    icon: Cloud,
     color: "accent",
   },
   {
-    title: "Retail Product Display Unit (RPDU)",
+    title: "Oil & Gas Retail Deployments",
     description:
-      "Multilingual P10 LED display systems for Oil & Gas retail clients nationwide (IOCL, BPCL, HPCL, MRPL, NAYARA, AGCL, AG&P, IGL).",
-    technologies: ["ESP32", "P10 LED", "ESPNOW", "RS485", "FreeRTOS"],
+      "Firmware architecture and production releases at Innotronix Labs for Oil & Gas retailers including BPCL, HPCL, IOCL, NAYARA, JioBP, and IGL.",
+    technologies: ["ESP32", "FreeRTOS", "Modbus RTU", "MQTT", "OTA"],
     outcomes: [
-      "Distributed display sync & fault recovery",
-      "Client-specific firmware variants & branding",
+      "Part of 15+ products across 1,000+ industrial sites",
+      "~40% fewer field failures after reliability work",
     ],
     icon: Fuel,
     color: "primary",
   },
   {
-    title: "GPS Clock & Weather Boards",
+    title: "Indian Railways & Dubai Deployments",
     description:
-      "ESP32-based information display products with live time synchronization, sensor acquisition, and API-driven weather data presentation.",
-    technologies: ["ESP32", "GPS", "Sensors", "Wi-Fi", "HTTP"],
-    outcomes: ["Accurate GNSS-synced time display", "Live weather feeds via REST APIs"],
-    icon: Clock,
+      "Embedded products and Industrial IoT systems delivered at Innotronix Labs for Indian Railways and a Dubai client, alongside domestic Oil & Gas retail sites.",
+    technologies: ["ESP32", "ESP32-S3", "FreeRTOS", "Remote Monitoring"],
+    outcomes: [
+      "Domestic and international field deployments",
+      "Reliability engineering in noisy industrial environments",
+    ],
+    icon: Train,
     color: "accent",
   },
   {
-    title: "Stock Board + Embedded Web",
+    title: "DMD LED Display Firmware",
     description:
-      "Stock ticker/display board firmware fetching market data via HTTP and hosting a microcontroller web app for configuration and content management.",
-    technologies: ["ESP32-S3", "Wi-Fi AP/STA", "REST API", "Embedded Web"],
-    outcomes: ["Remote content updates", "On-device config & monitoring UI"],
-    icon: Cloud,
+      "ESP32 and ESP32-S3 firmware for monochrome and RGB DMD LED displays, delivered as part-time consulting with Smart Logic Technologies.",
+    technologies: ["ESP32", "ESP32-S3", "DMD", "Wi-Fi"],
+    outcomes: [
+      "Monochrome and RGB DMD display firmware",
+      "Embedded products for display and information boards",
+    ],
+    icon: Monitor,
     color: "primary",
+  },
+  {
+    title: "GPS, Weather & Stock Ticker Boards",
+    description:
+      "ESP32/ESP32-S3 firmware for GPS, weather, and stock ticker boards with Wi-Fi AP/STA connectivity, HTTP REST clients, and embedded web interfaces.",
+    technologies: ["ESP32", "ESP32-S3", "Wi-Fi AP/STA", "HTTP/REST", "Embedded Web"],
+    outcomes: [
+      "Connected information boards with REST clients",
+      "On-device web interfaces for configuration",
+    ],
+    icon: Clock,
+    color: "accent",
   },
 ];
 

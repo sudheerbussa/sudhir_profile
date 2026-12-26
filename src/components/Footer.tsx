@@ -1,5 +1,4 @@
-import { motion } from "framer-motion";
-import { Cpu, Mail, Phone, Linkedin, Github } from "lucide-react";
+import { Cpu, Mail, Phone, Linkedin, MapPin, Globe } from "lucide-react";
 
 const Footer = () => {
   return (
@@ -20,7 +19,7 @@ const Footer = () => {
               </span>
             </div>
             <p className="text-sm text-muted-foreground mb-4">
-              Senior Lead, Embedded Software Engineer — Industrial IoT and display firmware on ESP32/ESP8266 and FreeRTOS, deployed across Oil &amp; Gas retail and Indian Railways.
+              Senior Lead, Embedded Software Engineer — Industrial IoT &amp; Firmware Architect (ESP32, FreeRTOS, Modbus RTU, MQTT, OTA). Pune, Maharashtra, India.
             </p>
             <div className="flex items-center gap-1">
               <span className="w-2 h-2 rounded-full bg-accent led-pulse" />
@@ -48,6 +47,10 @@ const Footer = () => {
           <div>
             <h4 className="font-mono text-primary mb-4">// Contact</h4>
             <div className="space-y-3">
+              <p className="flex items-center gap-3 text-sm text-muted-foreground">
+                <MapPin className="w-4 h-4" />
+                Pune, Maharashtra, India
+              </p>
               <a
                 href="mailto:sahasudheer@gmail.com"
                 className="flex items-center gap-3 text-sm text-muted-foreground hover:text-primary transition-colors"
@@ -60,7 +63,23 @@ const Footer = () => {
                 className="flex items-center gap-3 text-sm text-muted-foreground hover:text-accent transition-colors"
               >
                 <Phone className="w-4 h-4" />
-                +91 8055292935
+                +91-8055292935
+              </a>
+              <a
+                href="https://www.linkedin.com/in/sudhir-bussa-93a57922/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 text-sm text-muted-foreground hover:text-primary transition-colors"
+              >
+                <Linkedin className="w-4 h-4" />
+                LinkedIn
+              </a>
+              <a
+                href="https://sudhir-profile.vercel.app"
+                className="flex items-center gap-3 text-sm text-muted-foreground hover:text-accent transition-colors"
+              >
+                <Globe className="w-4 h-4" />
+                sudhir-profile.vercel.app
               </a>
             </div>
           </div>
