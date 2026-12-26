@@ -7,7 +7,7 @@ const projects = [
   {
     title: "Industrial IoT Gateways & Hubs",
     description:
-      "Multi-node ESP32/ESP32-S3 industrial IoT gateways and hubs at Innotronix Labs, with RS485/Modbus RTU dispensers and ATG probes, BLE POS integration, and mesh networking.",
+      "Multi-node ESP32/ESP32-S3 gateways and hubs at Innotronix Labs, with RS485/Modbus RTU dispensers and ATG probes, BLE POS integration, and mesh networking.",
     technologies: ["ESP32", "ESP32-S3", "Modbus RTU", "RS485", "BLE", "Mesh Network"],
     outcomes: [
       "Field-deployed industrial telemetry and control",
@@ -126,7 +126,7 @@ const ProjectsSection = () => {
                   {project.title}
                 </h3>
 
-                <p className="text-sm text-muted-foreground mb-4 line-clamp-3">
+                <p className="text-sm text-muted-foreground mb-4">
                   {project.description}
                 </p>
 
